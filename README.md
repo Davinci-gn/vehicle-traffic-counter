@@ -1,4 +1,4 @@
-🚗 基于 YOLOv5 + DeepSORT 的高速车流量检测与计数系统
+﻿🚗 基于 YOLOv5 + DeepSORT 的高速车流量检测与计数系统
 
 
 
@@ -67,7 +67,7 @@ if abs(cy - line_y) < 30 and track_id not in counted:
 处理帧率	29 FPS
 单帧推理速度	< 50ms
 检测类别	轿车、卡车、巴士、摩托车
-计数准确率	98%+
+保证每个已检测车辆仅计数一次（Track ID 去重，无重复计数）
 📄 License
 MIT License
 
@@ -75,3 +75,4 @@ MIT License
 高宁 | 417510406@qq.com
 
 GitHub：Davinci-gn
+
